@@ -1,0 +1,7 @@
+{
+  "name": "Zad | زاد - B2B Marketplace",
+  "description": "The leading digital supply chain platform for retailers in Sudan. Smart procurement, flexible payments, and reliable delivery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
